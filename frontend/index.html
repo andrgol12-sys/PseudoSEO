@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Разработка SEO-ядра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Разработка SEO-ядра</h1>
+            <p class="subtitle">Автоматический анализ сайта и генерация семантического ядра с помощью AI</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input 
+                    type="url" 
+                    id="urlInput" 
+                    placeholder="Введите URL сайта для анализа (например: https://example.com)"
+                    required
+                />
+                <button id="analyzeBtn" class="analyze-btn">
+                    <span class="btn-text">Анализировать</span>
+                    <span class="btn-loader" style="display: none;">⏳</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="resultsSection" class="results-section" style="display: none;">
+            <div class="log-section">
+                <h2>📋 Лог выполнения</h2>
+                <div id="logContainer" class="log-container"></div>
+            </div>
+
+            <div id="planSection" class="plan-section" style="display: none;">
+                <h2>📝 План анализа</h2>
+                <div id="planContainer" class="plan-container"></div>
+            </div>
+
+            <div id="stepsSection" class="steps-section" style="display: none;">
+                <h2>🔄 Промежуточные результаты</h2>
+                <div id="stepsContainer" class="steps-container"></div>
+            </div>
+
+            <div id="finalSection" class="final-section" style="display: none;">
+                <h2>✅ Финальное SEO-ядро</h2>
+                <div id="finalResult" class="final-result"></div>
+                <button id="copyBtn" class="copy-btn">📋 Копировать результат</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
